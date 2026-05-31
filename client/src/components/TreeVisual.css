@@ -1,0 +1,49 @@
+.tree-visual {
+  text-align: center;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f0f9e8 0%, #e8f5d8 100%);
+  border-radius: 16px;
+  border: 2px solid #b8dea0;
+  transition: all 0.3s ease;
+}
+
+.tree-visual.wilted {
+  background: linear-gradient(135deg, #f9f0e8 0%, #f5e8d8 100%);
+  border-color: #dea0b8;
+}
+
+.tree-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80px;
+}
+
+.tree-big-emoji {
+  font-size: 4rem;
+  line-height: 1.2;
+  display: block;
+  text-align: center;
+}
+
+.tree-warning {
+  color: #c0392b;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.tree-label {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  color: #4a7c2f;
+}
+
+.tree-stage-name {
+  font-weight: 600;
+}
+
+.tree-wilt-note {
+  color: #c0392b;
+  font-size: 0.85rem;
+}

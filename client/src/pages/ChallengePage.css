@@ -1,0 +1,225 @@
+.challenge-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.challenge-container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.challenge-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.challenge-header h1 {
+  color: #2d5016;
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+.challenge-header p {
+  color: #666;
+}
+
+.form-section {
+  margin-bottom: 1.75rem;
+}
+
+.section-label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.type-selector {
+  display: flex;
+  gap: 1rem;
+}
+
+.type-btn {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 1.25rem;
+  border: 2px solid #ddd;
+  background: #fafafa;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 1rem;
+}
+
+.type-btn:hover {
+  border-color: #4a7c2f;
+}
+
+.type-btn.active {
+  border-color: #2d5016;
+  background: #f0f9e8;
+  color: #2d5016;
+  font-weight: 600;
+}
+
+.type-icon {
+  font-size: 2rem;
+}
+
+.duration-selector {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.duration-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.85rem 1rem;
+  border: 2px solid #ddd;
+  background: #fafafa;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  min-width: 80px;
+}
+
+.duration-btn:hover {
+  border-color: #4a7c2f;
+}
+
+.duration-btn.active {
+  border-color: #2d5016;
+  background: #f0f9e8;
+}
+
+.duration-days {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2d5016;
+}
+
+.duration-label {
+  font-size: 0.7rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.duration-stake {
+  font-size: 0.8rem;
+  color: #b8860b;
+  font-weight: 600;
+  margin-top: 0.15rem;
+}
+
+.stake-summary {
+  background: #fff8e1;
+  border: 1.5px solid #f0c040;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.stake-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.stake-label {
+  font-weight: 600;
+  color: #7a5c00;
+}
+
+.stake-amount {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #b8860b;
+}
+
+.stake-amount small {
+  font-size: 0.7rem;
+  font-weight: 400;
+}
+
+.stake-note {
+  margin: 0;
+  font-size: 0.83rem;
+  color: #8a6c00;
+  line-height: 1.5;
+}
+
+.challenge-error {
+  background: #ffeaea;
+  border: 1px solid #f8a0a0;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  color: #c0392b;
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+}
+
+.challenge-success {
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  color: #2e7d32;
+  font-size: 0.88rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.btn-join {
+  width: 100%;
+  padding: 1rem;
+  background: #2d5016;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 1.5rem;
+}
+
+.btn-join:hover:not(:disabled) {
+  background: #4a7c2f;
+}
+
+.btn-join:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.challenge-info {
+  background: #fafafa;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+}
+
+.challenge-info h3 {
+  margin: 0 0 0.75rem;
+  color: #2d5016;
+  font-size: 1rem;
+}
+
+.challenge-info ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #555;
+  font-size: 0.88rem;
+  line-height: 2;
+}

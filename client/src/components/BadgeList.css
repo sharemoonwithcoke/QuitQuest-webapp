@@ -1,0 +1,29 @@
+.badge-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.badge-empty {
+  color: #888;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.badge-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+  border: 1.5px solid #81c784;
+  border-radius: 20px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #2e7d32;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.badge-icon {
+  font-size: 1rem;
+}

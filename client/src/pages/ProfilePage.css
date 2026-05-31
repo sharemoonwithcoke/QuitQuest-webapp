@@ -1,0 +1,197 @@
+.profile-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.profile-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  gap: 1rem;
+  color: #666;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 4px solid #e0e0e0;
+  border-top-color: #4a7c2f;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.profile-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  border: 1px solid #f0f0f0;
+}
+
+.card-title {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.profile-header-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.profile-avatar {
+  width: 72px;
+  height: 72px;
+  background: linear-gradient(135deg, #2d5016, #6aab3e);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.profile-name {
+  margin: 0 0 0.2rem;
+  font-size: 1.4rem;
+  color: #2d5016;
+}
+
+.profile-handle {
+  color: #aaa;
+  font-size: 0.88rem;
+  margin: 0 0 0.5rem;
+}
+
+.profile-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  border: 1.5px solid #ffb74d;
+  border-radius: 20px;
+  padding: 0.25rem 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.title-icon {
+  font-size: 1rem;
+}
+
+.title-name {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #e65100;
+}
+
+.profile-completions {
+  margin: 0;
+  color: #777;
+  font-size: 0.85rem;
+}
+
+.profile-coins {
+  flex-shrink: 0;
+}
+
+.settings-desc {
+  color: #666;
+  font-size: 0.88rem;
+  margin: 0 0 1rem;
+  line-height: 1.5;
+}
+
+.settings-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.settings-form label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 0.35rem;
+}
+
+.settings-form input {
+  padding: 0.6rem 0.9rem;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 160px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.settings-form input:focus {
+  border-color: #4a7c2f;
+}
+
+.save-msg {
+  font-size: 0.88rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  margin-bottom: 0.75rem;
+}
+
+.save-msg.success {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 1px solid #a5d6a7;
+}
+
+.save-msg.error {
+  background: #ffeaea;
+  color: #c0392b;
+  border: 1px solid #f8a0a0;
+}
+
+.btn-save {
+  padding: 0.65rem 1.5rem;
+  background: #2d5016;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-save:hover:not(:disabled) {
+  background: #4a7c2f;
+}
+
+.btn-save:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.coins-note {
+  color: #666;
+  font-size: 0.88rem;
+  line-height: 1.7;
+  margin: 0;
+}
